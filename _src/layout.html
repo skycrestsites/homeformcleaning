@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="robots" content="{{robots}}">
+  <link rel="canonical" href="{{canonical}}">
+
+  <!-- Local SEO: Cincinnati, OH (home base) and Phoenix, AZ -->
+  <meta name="geo.region" content="US-OH">
+  <meta name="geo.placename" content="Cincinnati, Ohio; Phoenix, Arizona">
+  <meta name="geo.position" content="39.1031;-84.5120">
+  <meta name="ICBM" content="39.1031, -84.5120">
+
+  <!-- Social sharing -->
+  <meta property="og:site_name" content="HomeForm Cleaning">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta property="og:image" content="{{og_image}}">
+  <meta property="og:image:alt" content="HomeForm Cleaning: Airbnb and residential cleaning in Cincinnati, OH and Phoenix, AZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{title}}">
+  <meta name="twitter:description" content="{{description}}">
+  <meta name="twitter:image" content="{{og_image}}">
+  <meta name="theme-color" content="#0d4f85">
+  <meta name="format-detection" content="telephone=yes">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/favicon-192.png">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+{{preload}}
+  <script src="/assets/js/main.js" defer></script>
+
+  <!-- Google Tag Manager (carried over from the original site) -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K5C2RV89');</script>
+
+  <script type="application/ld+json">
+{{schema}}
+  </script>
+</head>
+<body class="page-{{slug}}">
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K5C2RV89" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+  <a class="skip-link" href="#main">Skip to Content</a>
+{{> header}}
+  <main id="main">
+{{content}}
+  </main>
+{{> footer}}
+{{> mobile-bar}}
+</body>
+</html>

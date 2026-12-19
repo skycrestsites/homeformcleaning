@@ -1,0 +1,137 @@
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img class="hero-poster" src="/assets/images/home/hero-poster.webp" alt="" width="1600" height="900" fetchpriority="high">
+        <video class="hero-video" muted loop playsinline preload="none" poster="/assets/images/home/hero-poster.webp"
+          data-hero-video data-src="/assets/video/hero.mp4" data-src-mobile="/assets/video/hero-mobile.mp4"></video>
+      </div>
+      <div class="container hero-inner">
+        <p class="hero-eyebrow">Cincinnati, OH &nbsp;·&nbsp; Phoenix, AZ</p>
+        <h1 id="hero-title">The <strong>Premier</strong> Provider for <strong>Airbnb</strong> &amp; <strong>Residential</strong> Cleaning</h1>
+        <p class="hero-lead">Eco-friendly, meticulous home, move-in/move-out and Airbnb turnover cleaning with personalized care.</p>
+        <div class="btn-row hero-actions">
+          <a class="btn btn-primary btn-lg" href="/service-overview">Our Services</a>
+          <a class="btn btn-glass btn-lg" href="#book">Book Now</a>
+        </div>
+        <ul class="hero-trust">
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3 3 7-7"/></svg>Experienced &amp; insured</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3 3 7-7"/></svg>Eco-friendly products</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3 3 7-7"/></svg>100% customer satisfaction</li>
+        </ul>
+      </div>
+      <button type="button" class="video-toggle" data-video-toggle aria-pressed="false" hidden>
+        <svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2h3v12H4zM9 2h3v12H9z"/></svg>
+        <svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg>
+        <span class="sr-only">Pause background video</span>
+      </button>
+      <svg class="curve curve--bottom" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80V40C360 70 1000 10 1440 0v80z"/></svg>
+    </section>
+
+    <section class="intro section" aria-labelledby="intro-title">
+      <img class="section-bg section-bg--whisper" src="/assets/images/home/kitchen.webp" alt="" loading="lazy" decoding="async" width="1600" height="1060">
+      <div class="container intro-grid">
+        <div class="collage reveal">
+          <figure class="collage-main"><img src="/assets/images/home/kitchen.webp" alt="A modern kitchen with white cabinets, a white island with a sink, pendant lighting and a marble backsplash" width="1600" height="1060" loading="lazy" decoding="async"></figure>
+          <figure class="collage-a"><img src="/assets/images/home/living-room-sm.webp" alt="Living room with a white sofa, coffee table, lamp, record player and striped rug" width="800" height="533" loading="lazy" decoding="async"></figure>
+          <figure class="collage-b"><img src="/assets/images/home/bathroom-sm.webp" alt="A modern bathroom with a large mirror, vessel sink vanity and glass-enclosed rain shower" width="800" height="533" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="intro-copy reveal">
+          <p class="eyebrow">Welcome to HomeForm</p>
+          <h2 id="intro-title">A cleaner home, without the hassle</h2>
+          <p><strong>HomeForm</strong> is the top home cleaning service, leaving your home spotless and stress-free. We've got you covered, from deep cleaning to scheduling routine service. Book today and enjoy a cleaner home!</p>
+          <p>We know your time is valuable, so we're committed to providing professional services that make your life easier. <strong>HomeForm</strong> is here to take the hassle out of home care.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#our-services">Our Services</a>
+            <a class="btn btn-outline" href="tel:6027599323">(602) 759-9323</a>
+            <a class="btn btn-outline" href="tel:5136479050">(513) 647-9050</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section section--navy" id="our-services" aria-labelledby="services-title">
+      <span id="services" class="anchor-alias" aria-hidden="true"></span>
+      <svg class="curve curve--top" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v20C1040 80 420 70 0 0z"/></svg>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--light">What we do</p>
+          <h2 id="services-title">Our Services</h2>
+          <p>Not every home needs the same level of care, and that's okay. We match every client with the right service based on where their home is starting from.</p>
+        </div>
+{{> services-cards}}
+        <p class="services-foot reveal">Not sure which one fits? <a href="/service-overview">Find the best service for your home <svg viewBox="0 0 16 12" aria-hidden="true"><path d="M1 6h13M9.5 1.5 14 6l-4.5 4.5"/></svg></a></p>
+      </div>
+    </section>
+
+{{> why-us}}
+
+    <section class="team section" id="about" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">About Us</p>
+          <h2 id="team-title">Meet the team behind it all.</h2>
+        </div>
+
+        <article class="member reveal">
+          <figure class="member-photo"><img src="/assets/images/team/brayden-martin.webp" alt="Brayden Martin, co-founder of HomeForm Cleaning" width="640" height="640" loading="lazy" decoding="async"></figure>
+          <div class="member-copy">
+            <p class="member-role">Co-Founder</p>
+            <h3>Brayden Martin</h3>
+            <p>With management experience and a passion for cleanliness, he established HomeForm to meet the demand for reliable cleaning. His focus on customer satisfaction and a hands-on approach has built a loyal clientele. Under his leadership, HomeForm Cleaning is recognized for its attention to detail and professionalism, making it a trusted choice by homeowners everywhere.</p>
+            <p class="member-contact">Contact Me! <a href="mailto:brayden@homeformcleaning.com">brayden@homeformcleaning.com</a></p>
+            <a class="btn btn-primary" href="#book">Book Now</a>
+          </div>
+        </article>
+
+        <article class="member member--flip reveal">
+          <figure class="member-photo"><img src="/assets/images/team/cristian-lawless.webp" alt="Cristian Lawless, co-founder of HomeForm Cleaning" width="640" height="640" loading="lazy" decoding="async"></figure>
+          <div class="member-copy">
+            <p class="member-role">Co-Founder</p>
+            <h3>Cristian Lawless</h3>
+            <p>With extensive marketing expertise and a strong background in professional cleaning, he played an essential role as a key member of the dynamic duo that founded HomeForm. Their goal was to provide the community with premium, high-quality cleaning services that exceed expectations and deliver exceptional results.</p>
+            <p class="member-contact">Contact Me! <a href="mailto:cristian@homeformcleaning.com">cristian@homeformcleaning.com</a></p>
+            <a class="btn btn-primary" href="#book">Book Now</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+{{> reviews}}
+
+    <section class="areas section" aria-labelledby="areas-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Service Areas</p>
+          <h2 id="areas-title">Proudly cleaning homes in Cincinnati &amp; Phoenix</h2>
+          <p>Residential, deep, move-in/move-out and Airbnb turnover cleaning, from one trusted team in two cities.</p>
+        </div>
+        <ul class="area-grid">
+          <li class="area-card reveal">
+            <svg class="area-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7zm0 4.5A2.5 2.5 0 1 0 12 11.5 2.5 2.5 0 0 0 12 6.5z"/></svg>
+            <h3>Cincinnati, Ohio</h3>
+            <p>House cleaning, deep cleaning, move-in/move-out and Airbnb cleaning for Cincinnati homeowners and hosts.</p>
+            <a class="area-phone" href="tel:5136479050">(513) 647-9050</a>
+          </li>
+          <li class="area-card reveal">
+            <svg class="area-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7zm0 4.5A2.5 2.5 0 1 0 12 11.5 2.5 2.5 0 0 0 12 6.5z"/></svg>
+            <h3>Phoenix, Arizona</h3>
+            <p>House cleaning, deep cleaning, move-in/move-out and vacation rental turnovers for Phoenix homeowners and hosts.</p>
+            <a class="area-phone" href="tel:6027599323">(602) 759-9323</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="faq section section--tint" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="section-head section-head--left reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Frequently asked questions</h2>
+          <p>Can't find what you're looking for? Call us at <a href="tel:5136479050">(513) 647-9050</a> (Cincinnati) or <a href="tel:6027599323">(602) 759-9323</a> (Arizona).</p>
+        </div>
+        <div class="faq-list reveal">
+{{faq}}
+        </div>
+      </div>
+    </section>
+
+{{> book}}

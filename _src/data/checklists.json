@@ -1,0 +1,636 @@
+{
+  "standard": [
+    {
+      "title": "Pre-Cleaning Preparation",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Review client profile for special instructions or preferences",
+            "Confirm all cleaning supplies and equipment are packed",
+            "Check for any areas client wants prioritized",
+            "Pre-Cleaning Pictures"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kitchen",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Appliance exteriors cleaned",
+            "Microwave exterior/interior cleaned",
+            "Tables and chairs cleaned",
+            "Countertops and backsplash disinfected (all items removed and replaced)",
+            "Cabinet fronts cleaned",
+            "Sinks scrubbed and disinfected",
+            "Floor vacuumed and/or lightly mopped",
+            "Windowsills & blinds dusted",
+            "Baseboards dusted",
+            "Fingerprints removed from all woodwork, doorframes, and switch plates",
+            "Trash emptied"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bedrooms",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Beds made",
+            "Lamps cleaned and lampshades dusted",
+            "Picture frames dusted",
+            "Furniture dusted - top, front, and underneath (wipedown if needed)",
+            "Floors vacuumed and/or lightly mopped (under bed if accessible)",
+            "Windowsills & blinds dusted",
+            "Baseboards dusted",
+            "Fingerprints removed from all woodwork, doorframes and switch plates",
+            "Trash emptied",
+            "Mirrors cleaned",
+            "General straightening completed"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bathrooms",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Tub and shower tiles scrubbed, disinfected and rinsed",
+            "Toilets disinfected inside and out",
+            "Chrome fixtures cleaned and shined",
+            "Towels neatly hung and folded",
+            "Countertops disinfected (all items removed and replaced)",
+            "Cabinet front cleaned",
+            "Sinks scrubbed and disinfected",
+            "Floor vacuumed and/or lightly mopped",
+            "Windowsills & blinds dusted",
+            "Baseboards dusted",
+            "Trash emptied",
+            "Mirrors cleaned"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Other Living Areas",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Cushions and pillows fluffed and straightened",
+            "Ceiling fans dusted (if accessible)",
+            "Lamps cleaned and lampshades dusted",
+            "Picture frames dusted",
+            "Furniture dusted - on top, on front and underneath (wipedown if needed)",
+            "Hardwood floors vacuumed and/or lightly mopped",
+            "Tile floors vacuumed and/or washed",
+            "Hallways and stairs vacuumed and/or lightly mopped",
+            "Carpets vacuumed",
+            "Windowsills & blinds dusted",
+            "Baseboards dusted",
+            "Fingerprints removed from all woodwork, doorframes and switch plates",
+            "Trash emptied",
+            "General straightening completed"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Best Practices",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Always work from top to bottom in each room",
+            "Use appropriate cleaning products for each surface",
+            "Wear protective gloves when using cleaning chemicals",
+            "Ensure proper ventilation when using strong cleaners"
+          ]
+        }
+      ]
+    }
+  ],
+  "deep": [
+    {
+      "title": "Pre-Cleaning Preparation",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Bring additional supplies (magic erasers, scrub brushes, degreasers)",
+            "Discuss with client about moving furniture and accessing cabinets",
+            "Take before photos"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kitchen",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Appliance exteriors cleaned",
+            "Microwave exterior/interior pre-soaked & cleaned",
+            "Tables & chairs cleaned (legs & connectors wiped down)",
+            "Undertable wiped & dusted",
+            "Countertops & backsplash wiped down & disinfected (all items removed & replaced)",
+            "Cabinet fronts cleaned & polished",
+            "Sinks soaked, scrubbed, & disinfected",
+            "Floor vacuumed &/or heavily mopped",
+            "Windowsills & blinds wet wiped & dusted",
+            "Baseboards wiped down, then dusted",
+            "Fingerprints removed from all woodwork, doorframes, & switch plates",
+            "Trash emptied & disinfected",
+            "Clean wall stains, debris, & excess dirt (depending on condition)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bedrooms",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Beds made",
+            "Lamps wiped down & lampshades dusted",
+            "Picture frames dusted",
+            "Furniture dusted - top, front, & underneath (wipedown if needed)",
+            "Floor vacuumed &/or heavily mopped (under bed if needed)",
+            "Windowsills & blinds wet wiped & dusted",
+            "Baseboards wiped down, then dusted",
+            "Fingerprints removed from all woodwork, doorframes & switch plates",
+            "Trash emptied & disinfected",
+            "Mirrors cleaned & buffed",
+            "General straightening completed",
+            "Clean wall stains, debris, & excess dirt (depending on condition)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bathroom",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Soak tub & shower with heavy duty cleaner (10-15 minutes)",
+            "Tiles & grout scrubbed with grout brush, disinfected & rinsed",
+            "Remove soap scum with magic eraser & scrubber",
+            "Toilets disinfected & wiped inside & out",
+            "Chrome fixtures cleaned & shined",
+            "Towels neatly hung & folded",
+            "Countertops disinfected (all items removed & replaced)",
+            "Cabinet front cleaned",
+            "Sinks scrubbed & disinfected",
+            "Floor vacuumed &/or deeply mopped",
+            "Windowsills & blinds wet wiped & dusted",
+            "Baseboards wiped down, then dusted",
+            "Trash emptied & disinfected",
+            "Mirrors cleaned & buffed",
+            "Clean wall stains, debris, & excess dirt (depending on condition)",
+            "Clean & dust exhaust fan cover & grill"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Other Living Areas",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Upholstered furniture vacuumed & wiped",
+            "Cushions & pillows fluffed & straightened",
+            "Ceiling fans dusted (if accessible)",
+            "Lamps deeply wiped & lampshades dusted",
+            "Picture frames dusted",
+            "Furniture dusted - on top, on front & underneath, remove scum",
+            "Hardwood floors vacuumed &/or deeply mopped",
+            "Tile floors vacuumed &/or mopped",
+            "Hallways & stairs vacuumed &/or deeply mopped",
+            "Carpets vacuumed",
+            "Windowsills & blinds wet wiped & dusted",
+            "Baseboards wiped down, then dusted",
+            "Fingerprints removed from all woodwork, doorframes & switch plates",
+            "Trash emptied & disinfected",
+            "General straightening completed",
+            "Clean wall stains, debris, & excess dirt (depending on condition)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Best Practices",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Always work from top to bottom in each room",
+            "Use appropriate cleaning products for each surface",
+            "Wear protective gloves when using cleaning chemicals",
+            "Ensure proper ventilation when using strong cleaners"
+          ]
+        }
+      ]
+    }
+  ],
+  "move": [
+    {
+      "title": "Kitchen",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Appliance exteriors cleaned",
+            "Fridge interior cleaned",
+            "Microwave exterior/interior pre-soaked & cleaned",
+            "Tables & chairs cleaned (legs & connectors wiped down)",
+            "Undertable wiped & dusted",
+            "Countertops & backsplash wiped down & disinfected (all items removed & replaced)",
+            "Cabinet exterior and interior dusted, cleaned & polished",
+            "Sinks soaked, scrubbed, & disinfected",
+            "Floor vacuumed &/or heavily mopped",
+            "Windowsills & blinds wet wiped & dusted",
+            "Baseboards wiped down, then dusted",
+            "Fingerprints removed from all woodwork, doorframes, & switch plates",
+            "Trash emptied & disinfected",
+            "Clean wall stains, debris, & excess dirt (depending on condition)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bedrooms",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Floor thoroughly vacuumed &/or heavily mopped",
+            "Interior windows, windowsills & blinds wet wiped & dusted",
+            "Baseboards wiped down, then dusted",
+            "Fingerprints removed from all woodwork, doorframes & switch plates",
+            "Trash collected & removed",
+            "Mirrors cleaned & buffed",
+            "Clean wall stains, debris, & excess dirt (depending on condition)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bathrooms",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Soak tub & shower with heavy duty cleaner (10-15 minutes)",
+            "Tiles & grout scrubbed with grout brush, disinfected & rinsed",
+            "Remove soap scum with magic eraser & scrubber",
+            "Toilets disinfected & wiped inside & out",
+            "Chrome fixtures cleaned & shined",
+            "Countertops disinfected (all items removed & replaced)",
+            "Cabinet exterior & interior cleaned & dusted",
+            "Sinks scrubbed & disinfected",
+            "Floor vacuumed &/or deeply mopped",
+            "Windows, windowsills & blinds wet wiped & dusted",
+            "Baseboards wiped down, then dusted",
+            "Trash collected & removed",
+            "Mirrors cleaned & buffed",
+            "Clean wall stains, debris, & excess dirt (depending on condition)",
+            "Wipe down & dust exhaust fan cover & grill"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Other Living Areas",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Ceiling fans dusted (if accessible)",
+            "Hardwood floors vacuumed &/or deeply mopped",
+            "Tile floors vacuumed &/or mopped",
+            "Hallways & stairs vacuumed &/or deeply mopped",
+            "Carpets vacuumed",
+            "Interior windows, windowsills & blinds wet wiped & dusted",
+            "Baseboards wiped down, then dusted",
+            "Fingerprints removed from all woodwork, doorframes & switch plates",
+            "Trash collected & removed",
+            "Clean wall stains, debris, & excess dirt (depending on condition)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Best Practices",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Always work from top to bottom in each room",
+            "Use appropriate cleaning products for each surface",
+            "Wear protective gloves when using cleaning chemicals",
+            "Ensure proper ventilation when using strong cleaners"
+          ]
+        }
+      ]
+    }
+  ],
+  "airbnb": [
+    {
+      "title": "Pre-Cleaning Inspection",
+      "groups": [
+        {
+          "title": null,
+          "items": [
+            "Check for damage, maintenance issues, or evidence of smoking",
+            "Report any issues immediately to property manager",
+            "Check for items left behind by previous guests (report before discarding)",
+            "Take before photos if necessary",
+            "Review any special instructions for the property"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bedrooms",
+      "groups": [
+        {
+          "title": "Bedding & Linens",
+          "items": [
+            "Strip all used linens (fitted sheet, flat sheets, duvet insert, pillowcases)",
+            "Replace with fresh, laundered linens",
+            "Make bed with: fitted sheet, flat sheet, duvet insert, top flat sheet",
+            "Place pillows per bed with clean pillowcases",
+            "Check linens for stains, damage, or hairs before making bed"
+          ]
+        },
+        {
+          "title": "Furniture & Surfaces",
+          "items": [
+            "Dust and wipe down nightstands (check inside drawers)",
+            "Dust and wipe down dressers (tops and underneath)",
+            "Wipe down all furniture surfaces",
+            "Check under bed for items or debris",
+            "Ensure furniture is properly arranged"
+          ]
+        },
+        {
+          "title": "Details",
+          "items": [
+            "Wipe down light switches with disinfectant",
+            "Wipe down door handles (inside and outside)",
+            "Dust window sills and blinds",
+            "Dust lamps and lamp shades",
+            "Empty and clean trash containers",
+            "Check closets for left-behind items",
+            "Ensure overhead lights are off, lamps are on"
+          ]
+        },
+        {
+          "title": "Floors",
+          "items": [
+            "Vacuum all carpeted areas thoroughly",
+            "Mop hard floors"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bathrooms",
+      "groups": [
+        {
+          "title": "Cleaning & Sanitizing",
+          "items": [
+            "Sanitize sink and all countertops",
+            {
+              "text": "Sanitize and scrub shower/tub including:",
+              "sub": [
+                "Grout lines",
+                "Tiles",
+                "Glass doors (no water spots or streaks)",
+                "Shower fixtures",
+                "Check for soap scum buildup"
+              ]
+            },
+            {
+              "text": "Clean and disinfect toilet:",
+              "sub": [
+                "Inside bowl",
+                "Outside surfaces",
+                "Under seat",
+                "Around base"
+              ]
+            },
+            "Clean mirrors (streak-free)",
+            "Wipe down cabinet fronts and handles",
+            "Check vents for dust"
+          ]
+        },
+        {
+          "title": "Linens & Supplies",
+          "items": [
+            "Replace used towels with fresh, clean ones",
+            "Place 1 clean hand towel in bathroom",
+            "Fold bath mat neatly for guest presentation",
+            "Restock toilet paper"
+          ]
+        },
+        {
+          "title": "Details",
+          "items": [
+            "Check for stray hairs on all surfaces",
+            "Wipe down light switches",
+            "Wipe down door handles",
+            "Clean faucets (check for buildup around base)",
+            "Empty and clean trash bin"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kitchen",
+      "groups": [
+        {
+          "title": "Appliances",
+          "items": [
+            {
+              "text": "Clean and sanitize refrigerator:",
+              "sub": [
+                "Remove all leftover food items",
+                "Wipe down interior shelves and drawers",
+                "Clean exterior (no fingerprints or smudges)"
+              ]
+            },
+            {
+              "text": "Clean freezer:",
+              "sub": [
+                "Empty completely",
+                "Wipe down interior"
+              ]
+            },
+            {
+              "text": "Clean microwave:",
+              "sub": [
+                "Interior (no food splatter)",
+                "Exterior (no fingerprints)",
+                "Turntable"
+              ]
+            },
+            {
+              "text": "Clean stove/oven:",
+              "sub": [
+                "Stovetop",
+                "Oven interior (if needed)",
+                "Exterior and control panel"
+              ]
+            },
+            "Empty and clean dishwasher",
+            "Verify dishwasher is completely empty"
+          ]
+        },
+        {
+          "title": "Surfaces & Sink",
+          "items": [
+            "Clean and sanitize all countertops",
+            "Clean and sanitize sink and faucet",
+            "Wipe down backsplash",
+            "Wipe down cabinet fronts and handles",
+            "Wipe down drawer handles"
+          ]
+        },
+        {
+          "title": "Trash & Details",
+          "items": [
+            "Empty and clean trash bin",
+            "Replace trash bag",
+            "Ensure all dishes, utensils, and cookware are washed and stored",
+            "Check cabinets for any food remnants"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Living Areas",
+      "groups": [
+        {
+          "title": "Furniture & Surfaces",
+          "items": [
+            "Reset any furniture that was moved",
+            "Vacuum/lint roll couch and chairs (check for hairs and stains)",
+            {
+              "text": "Dust and wipe down all surfaces, including:",
+              "sub": [
+                "Coffee tables",
+                "Side tables",
+                "Shelves",
+                "Entertainment center/TV stand"
+              ]
+            },
+            "Clean and dust all furniture (tops and underneath)"
+          ]
+        },
+        {
+          "title": "Electronics & High-Touch Areas",
+          "items": [
+            "Wipe down TV screen (no streaks)",
+            "Wipe down and disinfect remote controls",
+            "Clean electronic devices and entertainment systems",
+            "Wipe down thermostat controls",
+            "Wipe down light switches",
+            "Wipe down door handles (inside and outside)"
+          ]
+        },
+        {
+          "title": "Floors",
+          "items": [
+            "Vacuum all carpeted areas",
+            "Mop all hard floors"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "General Cleaning Tasks",
+      "groups": [
+        {
+          "title": "Windows & Doors",
+          "items": [
+            "Dust window sills",
+            "Clean blinds",
+            "Wipe down door frames"
+          ]
+        },
+        {
+          "title": "Final Details",
+          "items": [
+            "Check all amenities and appliances are in working order",
+            "Verify all light bulbs are working (report any burnt out bulbs)",
+            "Ensure proper temperature settings",
+            "Do final walk-through for any missed areas"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Final Double-Check",
+      "groups": [
+        {
+          "title": "Before Leaving",
+          "items": [
+            "Nothing wet left in washer",
+            "Dishwasher is empty",
+            "Overhead lights off, lamps can stay on",
+            "All trash removed from property",
+            "All cleaning supplies organized and inventory noted",
+            "Check inside all drawers and closets for left-behind items",
+            "All doors and windows are secure"
+          ]
+        },
+        {
+          "title": "Quality Assurance",
+          "items": [
+            "Beds made with fresh linens (no hairs, stains, or damage)",
+            "All bathrooms spotless and fully stocked",
+            "Kitchen clean and restocked",
+            "All floors swept/vacuumed and mopped",
+            "All high-touch surfaces disinfected",
+            "Property is guest-ready"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reporting",
+      "groups": [
+        {
+          "title": "Communicate Issues Immediately",
+          "items": [
+            "Property damage",
+            "Maintenance problems (leaky faucets, broken appliances, etc.)",
+            "Missing items or inventory needs",
+            "Safety concerns",
+            "Guest left-behind items (before disposal)"
+          ]
+        },
+        {
+          "title": "Documentation",
+          "items": [
+            "Completion Photos",
+            "Report any special circumstances or delays",
+            "Note any items that need restocking"
+          ]
+        }
+      ]
+    }
+  ]
+}
