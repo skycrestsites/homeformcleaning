@@ -146,6 +146,117 @@
       }
     }
 
+    /* ---------- Quote form: validate, POST to /api/quote, show success ---------- */
+    const form = $("[data-quote-form]");
+    if (form) {
+      const success = $("[data-quote-success]");
+      const status = $("[data-form-status]", form);
+      const submit = $("[data-submit]", form);
+      const ENDPOINT = form.getAttribute("action") || "/api/quote";
+      const FALLBACK = 'Please call us at <a href="tel:5136479050">(513) 647-9050</a> (Cincinnati) or <a href="tel:6027599323">(602) 759-9323</a> (Arizona).';
+
+      // On a service page, start with that service selected
+      const PRESELECT = {
+        "page-standard-cleaning": "Standard Cleaning",
+        "page-deep-cleaning": "Deep Cleaning",
+        "page-move-in-and-move-out": "Move-In / Move-Out Cleaning",
+        "page-vacation-rental-airbnb": "Vacation Rental (Airbnb) Cleaning",
+      };
+      const pageClass = Array.from(document.body.classList).find((c) => PRESELECT[c]);
+      if (pageClass) form.elements.service.value = PRESELECT[pageClass];
+
+      const fieldBox = (name) => {
+        const el = form.elements[name];
+        const node = el instanceof RadioNodeList ? el[0] : el;
+        return node && node.closest(".field");
+      };
+      const setError = (name, message) => {
+        const box = fieldBox(name);
+        if (!box) return;
+        const err = $(".field-error", box);
+        box.classList.toggle("has-error", Boolean(message));
+        if (err) { err.textContent = message || ""; err.hidden = !message; }
+        const inputs = $$("input, select, textarea", box);
+        inputs.forEach((i) => {
+          if (message) { i.setAttribute("aria-invalid", "true"); if (err) i.setAttribute("aria-describedby", err.id); }
+          else i.removeAttribute("aria-invalid");
+        });
+      };
+
+      const MESSAGES = {
+        first_name: "Please enter your first name.",
+        last_name: "Please enter your last name.",
+        phone: "Please enter a valid phone number.",
+        email: "Email addresses should follow the format user@domain.com.",
+        location: "Please choose your city.",
+        service: "Please choose a service.",
+        timing: "Please choose how soon you need a clean.",
+        recurring: "Please choose one option.",
+      };
+      const validate = (name) => {
+        const el = form.elements[name];
+        const value = (el.value || "").trim();
+        let ok = Boolean(value);
+        if (ok && name === "email") ok = /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/.test(value);
+        if (ok && name === "phone") ok = value.replace(/\D/g, "").length >= 10;
+        setError(name, ok ? "" : MESSAGES[name]);
+        return ok;
+      };
+
+      // Clear a field's error as soon as the visitor fixes it. This runs on input/change,
+      // never on blur: removing a message on blur shifts the layout mid-click.
+      Object.keys(MESSAGES).forEach((name) => {
+        const el = form.elements[name];
+        const nodes = el instanceof RadioNodeList ? Array.from(el) : [el];
+        const recheck = () => fieldBox(name).classList.contains("has-error") && validate(name);
+        nodes.forEach((n) => {
+          n.addEventListener("change", recheck);
+          n.addEventListener("input", recheck);
+        });
+      });
+
+      const showStatus = (html) => { status.innerHTML = html; status.hidden = !html; };
+      const busy = (on) => { submit.setAttribute("aria-busy", String(on)); submit.disabled = on; };
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        showStatus("");
+        const invalid = Object.keys(MESSAGES).filter((name) => !validate(name));
+        if (invalid.length) {
+          const first = form.elements[invalid[0]];
+          (first instanceof RadioNodeList ? first[0] : first).focus();
+          showStatus("Please check the highlighted fields.");
+          return;
+        }
+
+        busy(true);
+        const data = Object.fromEntries(new FormData(form));
+        try {
+          const res = await fetch(ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify(data),
+          });
+          const json = await res.json().catch(() => ({}));
+          if (res.ok && json.ok) {
+            $("[data-success-email]", success).textContent = data.email;
+            form.hidden = true;
+            success.hidden = false;
+            success.focus();
+            success.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+            window.dataLayer && window.dataLayer.push({ event: "quote_form_submit", service: data.service, location: data.location });
+            return;
+          }
+          if (json.errors) Object.entries(json.errors).forEach(([name, msg]) => setError(name, msg));
+          showStatus(`${json.error || "Something went wrong."} ${res.status >= 500 ? FALLBACK : ""}`);
+        } catch (err) {
+          showStatus(`We couldn't reach the server. ${FALLBACK}`);
+        } finally {
+          busy(false);
+        }
+      });
+    }
+
     /* ---------- Back to top ---------- */
     $$("[data-to-top]").forEach((a) =>
       a.addEventListener("click", (e) => {

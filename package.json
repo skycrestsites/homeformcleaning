@@ -4,6 +4,6 @@
   "description": "Static site for HomeForm Cleaning (homeformcleaning.com)",
   "scripts": {
     "build": "node build.mjs",
-    "dev": "node build.mjs && npx --yes serve -l 8080 dist"
+    "dev": "node build.mjs && node dev-server.mjs"
   }
 }

@@ -18,7 +18,106 @@
           <p class="book-note">All appointments cancelled within 24 hours of the scheduled time are subject to a $100 cancellation fee.</p>
         </div>
         <div class="book-form reveal">
-          <iframe src="https://dsdleads.fillout.com/t/xhZCDTfCDLus" title="Book a cleaning with HomeForm" loading="lazy" allow="clipboard-write" allowfullscreen></iframe>
+          <form class="quote-form" action="/api/quote" method="post" novalidate data-quote-form>
+            <div class="qf-head">
+              <p class="qf-title">Request your free quote</p>
+              <p class="qf-sub">How can we reach out to you? Fields marked <span aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
+            </div>
+
+            <div class="qf-grid">
+              <div class="field">
+                <label for="qf-first">First Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="qf-first" name="first_name" type="text" autocomplete="given-name" required maxlength="80">
+                <p class="field-error" id="qf-first-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="qf-last">Last Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="qf-last" name="last_name" type="text" autocomplete="family-name" required maxlength="80">
+                <p class="field-error" id="qf-last-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="qf-phone">Phone Number <span class="req" aria-hidden="true">*</span></label>
+                <input id="qf-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="40">
+                <p class="field-error" id="qf-phone-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="qf-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input id="qf-email" name="email" type="email" autocomplete="email" required maxlength="160">
+                <p class="field-error" id="qf-email-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="qf-location">Location <span class="req" aria-hidden="true">*</span></label>
+                <select id="qf-location" name="location" required>
+                  <option value="">Choose your city</option>
+                  <option>Cincinnati, OH</option>
+                  <option>Phoenix, AZ</option>
+                </select>
+                <p class="field-error" id="qf-location-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="qf-service">Service <span class="req" aria-hidden="true">*</span></label>
+                <select id="qf-service" name="service" required>
+                  <option value="">Choose a service</option>
+                  <option>Standard Cleaning</option>
+                  <option>Heavy Duty Standard Cleaning</option>
+                  <option>Deep Cleaning</option>
+                  <option>Deep Cleaning (Session Based)</option>
+                  <option>Move-In / Move-Out Cleaning</option>
+                  <option>Vacation Rental (Airbnb) Cleaning</option>
+                  <option>Not sure yet</option>
+                </select>
+                <p class="field-error" id="qf-service-error" hidden></p>
+              </div>
+
+              <fieldset class="field field--full choice" aria-describedby="qf-timing-error">
+                <legend>How soon are you looking for a clean? <span class="req" aria-hidden="true">*</span></legend>
+                <div class="choice-row">
+                  <label class="chip"><input type="radio" name="timing" value="ASAP (Within 7 Days)" required><span>ASAP (Within 7 Days)</span></label>
+                  <label class="chip"><input type="radio" name="timing" value="Less Than 30 Days"><span>Less Than 30 Days</span></label>
+                  <label class="chip"><input type="radio" name="timing" value="More Than 30 Days"><span>More Than 30 Days</span></label>
+                </div>
+                <p class="field-error" id="qf-timing-error" hidden></p>
+              </fieldset>
+
+              <fieldset class="field field--full choice" aria-describedby="qf-recurring-error">
+                <legend>Are you looking for a recurring service? <span class="req" aria-hidden="true">*</span></legend>
+                <div class="choice-col">
+                  <label class="option"><input type="radio" name="recurring" value="Yes, I am looking for a recurring service (weekly, bi-weekly, monthly)." required><span>Yes, I am looking for a recurring service (weekly, bi-weekly, monthly).</span></label>
+                  <label class="option"><input type="radio" name="recurring" value="No, I am looking for a one-time service."><span>No, I am looking for a one-time service.</span></label>
+                  <label class="option"><input type="radio" name="recurring" value="I'm a vacation rental owner looking for as-needed servicing."><span>I'm a vacation rental owner looking for as-needed servicing.</span></label>
+                </div>
+                <p class="field-error" id="qf-recurring-error" hidden></p>
+              </fieldset>
+
+              <div class="field field--full">
+                <label for="qf-address">Property address or ZIP <span class="opt">(optional)</span></label>
+                <input id="qf-address" name="address" type="text" autocomplete="street-address" maxlength="200">
+              </div>
+              <div class="field field--full">
+                <label for="qf-message">Anything else we should know? <span class="opt">(optional)</span></label>
+                <textarea id="qf-message" name="message" rows="3" maxlength="4000" placeholder="Bedrooms and bathrooms, pets, areas to prioritize…"></textarea>
+              </div>
+
+              <div class="hp" aria-hidden="true">
+                <label for="qf-gotcha">Leave this field empty</label>
+                <input id="qf-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+              </div>
+            </div>
+
+            <p class="form-status" role="alert" hidden data-form-status></p>
+            <button type="submit" class="btn btn-primary btn-lg btn-block qf-submit" data-submit>
+              <span class="qf-submit-label">Request My Quote</span>
+              <span class="spinner" aria-hidden="true"></span>
+            </button>
+            <p class="qf-fine">We'll only use your details to contact you about your cleaning. See our <a href="/privacy">privacy policy</a>.</p>
+          </form>
+
+          <div class="quote-success" hidden tabindex="-1" data-quote-success>
+            <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="25"/><path d="m15 27 7 7 15-16"/></svg>
+            <p class="qf-title">Thank you!</p>
+            <p>We will reach out to you ASAP with more information! A confirmation has been sent to <strong data-success-email></strong>.</p>
+            <p class="qf-fine">Need us sooner? Call <a href="tel:5136479050">(513) 647-9050</a> (Cincinnati) or <a href="tel:6027599323">(602) 759-9323</a> (Arizona).</p>
+          </div>
         </div>
       </div>
     </section>
